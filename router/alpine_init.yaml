@@ -1,0 +1,27 @@
+#cloud-config
+
+write_files:
+  - path: /etc/docker/daemon.json
+    permissions: '0644'
+    content: |
+      {
+        "registry-mirrors": [
+          "https://docker.1ms.run",
+          "https://docker.m.daocloud.io",
+          "https://docker.xuanyuan.me"
+        ]
+      }
+
+runcmd:
+# 开启 community 源
+- sed -i '/\/community$/s/^#//' /etc/apk/repositories
+
+# 安装 docker
+- apk add docker docker-cli-compose
+- rc-update add docker default
+- service docker start
+
+# 安装 qemu-guest-agent
+- apk add qemu-guest-agent
+- rc-update add qemu-guest-agent default
+- service qemu-guest-agent start
