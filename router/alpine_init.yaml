@@ -9,7 +9,10 @@ write_files:
           "https://docker.1ms.run",
           "https://docker.m.daocloud.io",
           "https://docker.xuanyuan.me"
-        ]
+        ],
+        "log-opts": {
+          "max-size": "20m"
+        }
       }
 
 runcmd:
