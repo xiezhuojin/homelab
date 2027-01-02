@@ -1,3 +1,3 @@
-[submodule "stack"]
-	path = router/stack
-	url = https://github.com/xiezhuojin/router-stack
+[submodule "edge-stack"]
+	path = router/edge-stack
+	url = https://github.com/xiezhuojin/edge-stack
