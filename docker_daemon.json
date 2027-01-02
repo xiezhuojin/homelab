@@ -5,6 +5,6 @@
     "https://docker.m.daocloud.io"
   ],
   "log-opts": {
-    "max-size": "20m"
+    "max-size": "10m"
   }
 }

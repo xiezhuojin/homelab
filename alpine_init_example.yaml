@@ -11,7 +11,7 @@ write_files:
           "https://docker.xuanyuan.me"
         ],
         "log-opts": {
-          "max-size": "20m"
+          "max-size": "10m"
         }
       }
 

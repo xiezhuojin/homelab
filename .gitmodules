@@ -1,3 +1,6 @@
 [submodule "edge-stack"]
-	path = edge/edge-stack
+	path = edge-stack
 	url = https://github.com/xiezhuojin/edge-stack
+[submodule "ops-stack"]
+	path = ops-stack
+	url = https://github.com/xiezhuojin/ops-stack
